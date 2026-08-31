@@ -110,6 +110,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー">ナイスアドナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー">ナイスロガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/フォーチュナー">フォーチュナー</a></li>  
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェリフ">シェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ">ミーティングシェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狼少年">狼少年</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/占い師">占い師</a></li>
@@ -125,6 +126,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アナライザー">アナライザー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター">ウルトラスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクスター">タスクスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パン屋">パン屋</a></li>  
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスプレス">エクスプレス</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ストルナー">ストルナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a></li>
@@ -149,6 +151,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー">カムバッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンドロイド">アンドロイド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタッフ">スタッフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トイレファン">トイレファン</a></li>  
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター">ベントマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー">ベントオープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター">ベントハンター</a></li>
