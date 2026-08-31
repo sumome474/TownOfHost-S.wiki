@@ -329,15 +329,18 @@
 
 <details close>
 <summary>モード</summary>
-<h4>TOH-Sの役職</h4>
+<h4>TOH-Sのモード</h4>
 <ul>
-  <li>なし</li>
+  <li>[[氷鬼]]</li>
 </ul>
-<h4>TOH・TOHKの役職</h4>
+<h4>TOH・TOHKのモード</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタンダード">スタンダード者</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタンダード">スタンダード</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/かくれんぼ">かくれんぼ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクバトル">タスクバトル</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/役職入りかくれんぼ">役職入りかくれんぼ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サドンデスモード">サドンデスモード</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マーダーミステリー">マーダーミステリー</a></li>
 </ul>
 </details>
-
-<details close>
