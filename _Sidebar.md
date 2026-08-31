@@ -173,6 +173,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア">ジャッカルマフィア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルウルフ">ジャッカルウルフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルドール">ジャッカルドール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カウントキラー">カウントキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー">ドッペルゲンガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/死神">死神</a></li>
@@ -182,6 +183,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェフ">シェフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペスト医師">ペスト医師</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー">カースメーカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジェスター">ジェスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスキューショナー">エクスキューショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マドンナ">マドンナ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マスメディア">マスメディア</a></li>
@@ -191,11 +193,13 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー">ミッショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/怪盗">怪盗</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/裏切者">裏切者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">藁人形</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
 </ul>
 </details>
 
