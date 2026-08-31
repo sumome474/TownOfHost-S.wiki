@@ -5,7 +5,7 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Sで追加された役職</h4>
 <ul>
-  <li>なし</li>
+  <li>[[裏切り者のクルー]]</li>
 </ul>
 
 <h4>TOH・TOHKの役職</h4>
