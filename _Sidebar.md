@@ -327,8 +327,6 @@
 </ul>
 </details>
 
-<details close>
-
 ***
 
 - [[モード/設定一覧]]
