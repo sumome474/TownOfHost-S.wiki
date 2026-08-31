@@ -327,8 +327,17 @@
 </ul>
 </details>
 
-***
+<details close>
+<summary>モード</summary>
+<h4>TOH-Sの役職</h4>
+<ul>
+  <li>なし</li>
+</ul>
+<h4>TOH・TOHKの役職</h4>
+※TOH-KのWikiページへ移動します
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタンダード">スタンダード者</a></li>
+</ul>
+</details>
 
-- [[モード一覧]]
-
-***
+<details close>
