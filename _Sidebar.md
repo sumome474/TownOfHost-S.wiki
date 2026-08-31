@@ -160,6 +160,7 @@
 <summary>ニュートラル陣営</summary>
 <h4>TOH-Sで追加された役職</h4>
 <ul>
+  <li>[[自称シェリフ]]</li>
   <li>[[いもり]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
