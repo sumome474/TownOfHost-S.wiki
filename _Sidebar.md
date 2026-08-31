@@ -111,6 +111,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー">ナイスロガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/フォーチュナー">フォーチュナー</a></li>  
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェリフ">シェリフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ">ミーティングシェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狼少年">狼少年</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/占い師">占い師</a></li>
@@ -146,6 +147,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター">サボタージュマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター">キャンドルライター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/雪だるま">雪だるま</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー">ウォーカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー">カムバッカー</a></li>
